@@ -9,17 +9,15 @@ Static single-page website — plain HTML and CSS, no JavaScript, no build step.
 
 Open `index.html` directly in a browser, or serve the folder with any static file server.
 
-## Images needed
+## Images
 
-Add these files to `images/` (the filenames below are already referenced in `index.html`):
-
-- `logo.png` — the 3 Star Septic Tank Cleaning circular logo
+- `logo.jpeg` — the 3 Star Septic Tank Cleaning circular logo
 - `service-installation.jpg` — precast concrete tank being lowered by crane
 - `service-tank.jpg` — septic tank installed/buried in the ground
 - `service-concrete-rings.jpg` — precast concrete tank section
 
-## Before deploying
+## Deployment
 
-`index.html` contains a canonical URL, Open Graph `og:url`, and a sitemap URL set to
-`https://scaleup-web.github.io/3-star-septic-tank-cleaning/` as a placeholder — update
-these to the real domain once the site's final URL is known.
+Hosted from this repo (`ScaleUp-web/Three-star`) via GitHub Pages, deployed from the
+`main` branch root. Canonical URL, Open Graph `og:url`, and the sitemap all point to
+`https://scaleup-web.github.io/Three-star/`.
